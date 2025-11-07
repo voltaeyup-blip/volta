@@ -1,0 +1,5 @@
+{
+  "name": "Gemini TTS Ad Creator",
+  "description": "A Text-to-Speech application that converts a promotional text for a Volta electric vehicle into audio using the Gemini API.",
+  "requestFramePermissions": []
+}
